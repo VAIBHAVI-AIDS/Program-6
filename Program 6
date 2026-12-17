@@ -31,3 +31,7 @@ int factorial(int n)
     return res;
   }
 } 
+
+OUTPUT: 
+Enter a number: 5 
+Square of 5 = 25 Factorial of 5 = 120 
